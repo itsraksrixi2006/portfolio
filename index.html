@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rakshayaa — Portfolio</title>
+  <meta name="description" content="Rakshayaa Raju Mahendran — AI & Data Enthusiast / Web Developer" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-bg">
+    <header class="site-header">
+      <div class="logo">Rakshayaa</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-left">
+          <h1 class="type-anim"><span id="typeTarget"></span><span class="cursor">|</span></h1>
+          <p class="subtitle">AI & Data Enthusiast • Prompt Engineering Explorer • BCA @ Bishop Heber College</p>
+          <p class="lead">I build clean, pastel web experiences and playful data tools that feel personal — part journal, part portfolio. Open to internships & collaborations.</p>
+          <div class="hero-links">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#resume">Download Resume</a>
+          </div>
+          <div class="sticker-row">
+            <span class="sticker">Python</span>
+            <span class="sticker">HTML</span>
+            <span class="sticker">Prompt Engineering</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="photo-polaroid">
+            <div class="polaroid-photo">Your Photo</div>
+            <div class="polaroid-caption">Rakshayaa R. Mahendran</div>
+            <div class="paper-note">AI & Web</div>
+          </div>
+          <div class="vintage-tape"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="card-section">
+        <div class="card">
+          <h2>About me</h2>
+          <p>
+            Hey — I’m <strong>Rakshayaa Raju Mahendran</strong>, an aspiring web developer and AI enthusiast studying BCA at Bishop Heber College.
+            I blend creativity and logic to build responsive interfaces and explore prompt engineering, data analysis, and automation. (Contact: <a href="mailto:ca245113315@bhc.edu.in">ca245113315@bhc.edu.in</a>.)
+          </p>
+          <ul class="info-list">
+            <li><strong>Top Skills:</strong> Cybersecurity, Python, HTML. :contentReference[oaicite:1]{index=1}</li>
+            <li><strong>Open to:</strong> Internships, collaborations, short-term projects.</li>
+            <li><strong>Location:</strong> Tiruchirappalli, Tamil Nadu, India. :contentReference[oaicite:2]{index=2}</li>
+          </ul>
+        </div>
+
+        <div class="card small-journal">
+          <h3>Journal</h3>
+          <p class="journal-text">Built small Python tools, explored prompt engineering, and practiced Java fundamentals. Learning by building — small experiments, big ideas.</p>
+          <div class="tiny-stickers">
+            <span>greensoft intern</span><span>infosys springboard</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS (Pinterest-style Masonry) -->
+      <section id="projects" class="projects-section">
+        <h2>Selected Projects</h2>
+        <div class="masonry" id="masonry">
+          <!-- Example project cards — replace with your repos / details -->
+          <article class="pin">
+            <div class="pin-image">Project Image</div>
+            <h3>Portfolio (this site)</h3>
+            <p class="pin-desc">A pastel, animatic portfolio built with HTML/CSS/JS — deployable to GitHub Pages.</p>
+            <a class="pin-link" href="https://github.com/itsraksrixi2006" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </article>
+
+          <article class="pin">
+            <div class="pin-image">Notebook</div>
+            <h3>Data Notebook</h3>
+            <p class="pin-desc">Python scripts for data analysis and small automation tools (intern projects).</p>
+          </article>
+
+          <article class="pin">
+            <div class="pin-image">Web App</div>
+            <h3>Interactive Web App</h3>
+            <p class="pin-desc">Practice projects using HTML/CSS/JS focusing on UI and small ML demos.</p>
+          </article>
+
+          <!-- more pins can be added here -->
+        </div>
+      </section>
+
+      <!-- RESUME / EXPERIENCE -->
+      <section id="resume" class="card-section">
+        <div class="card wide">
+          <h2>Experience & Education</h2>
+          <div class="resume-grid">
+            <div>
+              <h4>Greensoft Groups — Python Intern</h4>
+              <p>June 2025 - July 2025 — built small apps, practiced programming fundamentals. :contentReference[oaicite:3]{index=3}</p>
+            </div>
+            <div>
+              <h4>Bishop Heber College</h4>
+              <p>BCA, Computer Programming (June 2024 - July 2027). :contentReference[oaicite:4]{index=4}</p>
+            </div>
+          </div>
+          <a class="btn" href="resume.pdf" download>Download resume (PDF)</a>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="card-section">
+        <div class="card">
+          <h2>Contact</h2>
+          <p>Reach out for internships, collabs or project help.</p>
+          <form id="contactForm">
+            <label>
+              <input name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <input name="email" type="email" placeholder="Your email" required />
+            </label>
+            <label>
+              <textarea name="message" rows="4" placeholder="Message" required></textarea>
+            </label>
+            <div class="form-row">
+              <button class="btn" type="submit">Send</button>
+              <a class="ghost" href="mailto:ca245113315@bhc.edu.in">Or email me directly</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> Rakshayaa R. Mahendran</div>
+      <div class="socials">
+        <a href="https://github.com/itsraksrixi2006" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/rakshayaaraju" target="_blank">LinkedIn</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
